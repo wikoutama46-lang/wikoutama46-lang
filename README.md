@@ -3,7 +3,7 @@
 <div align="center">
   <!--  You can customize the typing text in the "lines=" section of the URL below -->
   <!--  For an ampersand (&), use &amp; (e.g., Analytics+%26+Optimization) -->
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&pause=1000&color=2E9EF7&center=true&vCenter=true&width=435&lines=Data+Analyst+%7C+Marketing+Analyst;Turning+Data+into+Actionable+Insights;Hello;Experienced+in+Working+on+ Several+Projects" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&pause=1000&color=2E9EF7&center=true&vCenter=true&width=435&lines=Data+Analyst+%7C+Marketing+Analyst;Turning+Data+into+Actionable+Insights;Hello;Experienced+in+Working+on+Several+Projects" alt="Typing SVG" />
 </div>
 
 <!-- 🔗 Update these links with your own social media and contact information -->
@@ -17,7 +17,7 @@
 Hello! Nice to meet you. My name is **Wiko Mangoli**, a Marketing Analyst with an interest in analyzing market trends, consumer behavior, and marketing performance to answer business questions, generate actionable insights, and provide data-driven marketing recommendations using analytical methods.
 
 <!-- 🌐 Replace "your-username" with your actual GitHub username -->
-### [🏆 Check Out My Full Portfolio Website](https://wikoutama46-lang.github.io/)
+### [🏆 Check Out My Full Portfolio](https://app.notion.com/p/Wiko-Brenton-Askelon-Mangoli-37f6ee21fb79805ab607d6fbf2ac798e?source=copy_link)
 
 ## 🛠️ Technical Skillset
 
